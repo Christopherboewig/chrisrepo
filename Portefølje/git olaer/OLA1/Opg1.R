@@ -1,7 +1,7 @@
 #Opgave 1.1 – find data
 #importerer data, og herefter tjekker med dim, head, names og str for at finde ud af hvordan vores data ser ud
 #alt læses som tekst, ellers bliver "12.600" til 12,6
-boligsiden <- read.csv("Portefølje/OLA1/boligsiden.csv", colClasses = "character")
+boligsiden <- read.csv("Portefølje/git olaer/OLA1/boligsiden.csv", colClasses = "character")
 dim(boligsiden)
 names(boligsiden)
 str(boligsiden)
@@ -134,4 +134,12 @@ sum(is.na(boligsiden))
 
 
 #Gemmer det rensede datasæt så opgave 2 kan bruge det
-saveRDS(df_boligsiden, "Portefølje/OLA1/df_boligsiden.rds")
+saveRDS(df_boligsiden, "Portefølje/git olaer/df_boligsiden.rds")
+
+
+
+
+
+
+
+
