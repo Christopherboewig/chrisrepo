@@ -1,11 +1,10 @@
 # graf til opgave 2: prisændringer #
 library(tidyverse)
-df_priser <- read_csv("OLA5/priser.csv")
-
-df_priser <- dbGetQuery(con, "
-  SELECT b.carid, b.soegning, p.pris, p.prisid
-  FROM pris p JOIN biler b ON b.carid = p.carid
-  WHERE b.soegning IS NOT NULL")
+# priser.csv er trukket ud af databasen med:
+# SELECT b.carid, b.soegning, p.pris, p.prisid
+# FROM pris p JOIN biler b ON b.carid = p.carid
+# WHERE b.soegning IS NOT NULL
+df_priser <- read_csv("Portefølje/OLA5/priser.csv")
 
 
 # der kommer kun en ny prisrække, når prisen ændrer sig
@@ -36,7 +35,7 @@ df_ændring %>%
        caption = "Kilde: egne data fra Bilbasen, 17. nov. til 4. dec.") +
   theme_classic()
 
-ggsave("OLA5/graf_prisaendringer.png", width = 8, height = 5, dpi = 300)
+ggsave("Portefølje/OLA5/graf_prisaendringer.png", width = 8, height = 5, dpi = 300)
 
 df_ændring %>%
   mutate(forskel_kr = seneste - første) %>%
