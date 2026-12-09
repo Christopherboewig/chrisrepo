@@ -4,8 +4,8 @@ library(pls)
 library(ggplot2)
 
 #Indlæser data fra opgave 1
-df_kvartal <- readRDS("Portefølje/OLA3/df_kvartal.rds")
-df_vaekst_kvartal <- readRDS("Portefølje/OLA3/df_vaekst_kvartal.rds")
+df_kvartal        <- readRDS("Portefølje/git olaer/OLA3/df_kvartal.rds")
+df_vaekst_kvartal <- readRDS("Portefølje/git olaer/OLA3/df_vaekst_kvartal.rds")
 
 col_names <- c("F2", "F3", "F4", "F5", "F9", "F6", "F7", "F8", "F10", "F12", "F13")
 y <- df_vaekst_kvartal$realvaekst

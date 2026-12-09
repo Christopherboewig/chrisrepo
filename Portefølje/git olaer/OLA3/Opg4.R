@@ -1,8 +1,8 @@
 # OLA 3 - Opgave 4
 
 #Indlæser data fra opgave 1
-df_vaekst_kvartal <- readRDS("Portefølje/OLA3/df_vaekst_kvartal.rds")
-samlet_indikator_df_combi <- readRDS("Portefølje/OLA3/samlet_indikator_df_combi.rds")
+df_vaekst_kvartal         <- readRDS("Portefølje/git olaer/OLA3/df_vaekst_kvartal.rds")
+samlet_indikator_df_combi <- readRDS("Portefølje/git olaer/OLA3/samlet_indikator_df_combi.rds")
 
 y <- df_vaekst_kvartal$realvaekst
 n_y <- length(y)
