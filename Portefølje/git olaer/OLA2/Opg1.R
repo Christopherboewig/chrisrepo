@@ -75,7 +75,7 @@ table(df_byer_bycat$bycat)  #antal byer i hver kategori
 #### Opgave 1.3 – Merge de to dataframes ####
 #opgaven beder om bolig-datasættet fra OLA 1, så vi bruger det rensede datasæt, som OLA1/Opg1.R gemmer
 #der er allerede fjernet boliger uden pris, adresse eller liggetid
-df_bolig_renset <- readRDS("Portefølje/OLA1/df_boligsiden.rds")
+df_bolig_renset <- readRDS("Portefølje/git olaer/OLA1/df_boligsiden.rds")
 df_bolig_renset <- na.omit(df_bolig_renset)
 nrow(df_bolig_renset)  #INDSÆT antal boliger (før 2367)
 
@@ -178,7 +178,7 @@ forskel_pct <- round((max(df_kvmpris_bycat$kvmpris) / min(df_kvmpris_bycat$kvmpr
 ggplot(df_kvmpris_bycat, aes(x = bycat, y = kvmpris)) +
   geom_bar(stat = "identity", fill = "pink", width = 0.7) +
   geom_text(aes(label = paste0(format(round(kvmpris), big.mark = ".", decimal.mark = ","), " kr.\n(n = ", antal, ")")), vjust = -0.3, size = 3.5) +
-  scale_y_continuous(limits = c(0, 30000), expand = c(0, 0),
+  scale_y_continuous(limits = c(0, 40000), expand = c(0, 0),
                      labels = scales::label_number(big.mark = ".", decimal.mark = ",", suffix = " kr.")) +
   labs(title = paste0("Højeste gennemsnitspris pr. m² er i ", højeste, " på ",
                      format(round(max(df_kvmpris_bycat$kvmpris)), big.mark = ".", decimal.mark = ","), " kr."),
@@ -189,4 +189,6 @@ ggplot(df_kvmpris_bycat, aes(x = bycat, y = kvmpris)) +
        y = "Kr. pr. m²",
        caption = "Inddeling: landsby under 1.000, lille by under 5.000, almindelig by under 20.000, større by under 100.000, storby 100.000 og op.\nKilde: Boligsiden, Danmarks Statistik og egne beregninger") +
   theme_bw()
+
+
 

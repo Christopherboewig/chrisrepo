@@ -184,3 +184,4 @@ max(table(df_model$retning)) / nrow(df_model)
 #Det seneste år og nogle af de interessante år
 df_model[df_model$År == max(df_model$År), c("År", "retning", "p_uden_aaret")]
 df_model[df_model$År %in% c(2005, 2020, 2022, 2025), c("År", "tillid", "retning")]
+

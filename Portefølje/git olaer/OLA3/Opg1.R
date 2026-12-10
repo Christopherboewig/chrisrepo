@@ -510,6 +510,8 @@ df_15
 df_15$korrelation^2
 
 #Gemmer data til opgave 2 og 4
-saveRDS(df_kvartal, "Portefølje/OLA3/df_kvartal.rds")
-saveRDS(df_vaekst_kvartal, "Portefølje/OLA3/df_vaekst_kvartal.rds")
-saveRDS(samlet_indikator_df_combi, "Portefølje/OLA3/samlet_indikator_df_combi.rds")
+saveRDS(df_kvartal,                "Portefølje/git olaer/OLA3/df_kvartal.rds")
+saveRDS(df_vaekst_kvartal,         "Portefølje/git olaer/OLA3/df_vaekst_kvartal.rds")
+saveRDS(samlet_indikator_df_combi, "Portefølje/git olaer/OLA3/samlet_indikator_df_combi.rds")
+
+

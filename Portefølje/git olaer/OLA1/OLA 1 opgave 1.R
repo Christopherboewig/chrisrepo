@@ -48,6 +48,3 @@ boligsiden_na <- boligsiden_rå[!complete.cases(boligsiden_rå), ]
 
 str(boligsiden_na)
 
-
-boligsiden_ren <- boligsiden
-

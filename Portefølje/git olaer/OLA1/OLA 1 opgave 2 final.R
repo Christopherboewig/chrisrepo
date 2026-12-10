@@ -1,4 +1,4 @@
-boligsiden_ren <- boligsiden
+
 # =============================================================================
 # OLA 1: Opgave 2 - 
 # =============================================================================
@@ -10,7 +10,7 @@ library(scales)
 
 # Rense data
 #Indhente data fra opgave 1
-source("OLA 1 opgave 1.R")
+source("Portefølje/git olaer/OLA1/OLA 1 opgave 1.R")
 
 # Subsette ren datasæt
 boligsiden_renSub <- boligsiden_ren
@@ -48,10 +48,11 @@ find_region <- function(postnr) {
   }
   return(retval)
 } 
-# Finde kilde argumentation for opdeling af regioner
+
 
 # Ny kolonne med region
 boligsiden_renSub$region <- sapply(boligsiden_renSub$postnr, find_region)
+
 
 # Alder funktion
 alderBr <- function(opført) {

@@ -32,7 +32,7 @@ library(stringr)
 con <- dbConnect(MariaDB(),
                  db = "bilbasen",
                  host = "localhost",
-                 user = "root",
+                 user = "Christopherb",
                  password = Sys.getenv("MYSQL_PWD"),
                  port = 3306)
 

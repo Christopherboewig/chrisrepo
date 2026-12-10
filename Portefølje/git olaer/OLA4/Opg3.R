@@ -1,3 +1,4 @@
+
 # OLA 4 - Opgave 3
 
 #### Opgave 3.1 – Hent fly og plot ####
@@ -20,11 +21,11 @@ library(httr)
 library(leaflet)
 #util.R ligger ikke i repoet, fordi den indeholder vores OpenSky-login
 #brug jeres egen util.R med en getToken()-funktion
-source("Portefølje/OLA4/util.R")
+source("~/Documents/DataAnalyseProjekter/Opgaver/util.R")
 
 ### --- Hente gamle fly --- ###
 #Hente training-data
-fl=list.files(path = "Portefølje/OLA4/Training",pattern = "*rds", full.names = T)
+fl=list.files(path = "Portefølje/git olaer/OLA4/Training",pattern = "*rds", full.names = T)
 collist=lapply(fl,readRDS)
 
 ### --- Hente nye fly --- ###
@@ -271,14 +272,14 @@ for (fly in 1:nrow(fly_u_små_fly)) {
 #send_mail = FALSE kører ikke overvågningen og sender ingen mail, når scriptet bare køres igennem
 send_mail <- FALSE
 if (send_mail) {
-  source("Portefølje/OLA4/surveillance script.R")
+  source("Portefølje/git olaer/OLA4/surveillance script.R")
 }
 
 
 #Opsætning af e-mail
 # Lave en e-mail skabelon klar med relevante input informationer
 if (send_mail) {
-  source("Portefølje/OLA4/automated email.R")
+  source("Portefølje/git olaer/OLA4/automated email.R")
 }
 
 
