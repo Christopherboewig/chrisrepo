@@ -3,7 +3,7 @@
 library(ggplot2)
 
 #Indlæser data fra opgave 2 og laver de to modeller igen
-df_fti_vaekst <- readRDS("Portefølje/OLA2/df_fti_vaekst.rds")
+df_fti_vaekst <- readRDS("Portefølje/git olaer/OLA2/df_fti_vaekst.rds")
 lm_di <- lm(realvaekst ~ di_fti, data = df_fti_vaekst)
 lm_dst <- lm(realvaekst ~ dst_fti, data = df_fti_vaekst)
 

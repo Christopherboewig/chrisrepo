@@ -306,5 +306,5 @@ df_aarsvaekst_di_nb_model
 di_prognose - aarsvaekst_model  #INDSÆT: så mange procentpoint ligger vores model under DI
 
 #Gemmer data til opgave 3 og 4
-saveRDS(df_fti_kvartal, "Portefølje/OLA2/df_fti_kvartal.rds")
-saveRDS(df_fti_vaekst, "Portefølje/OLA2/df_fti_vaekst.rds")
+saveRDS(df_fti_kvartal, "Portefølje/git olaer/OLA2/df_fti_kvartal.rds")
+saveRDS(df_fti_vaekst,  "Portefølje/git olaer/OLA2/df_fti_vaekst.rds")

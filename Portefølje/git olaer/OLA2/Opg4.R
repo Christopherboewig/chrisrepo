@@ -4,7 +4,7 @@ library(dkstat)
 library(ggplot2)
 
 #DI-FTI pr. kvartal fra opgave 2
-df_fti_kvartal <- readRDS("Portefølje/OLA2/df_fti_kvartal.rds")
+df_fti_kvartal <- readRDS("Portefølje/git olaer/OLA2/df_fti_kvartal.rds")
 
 #### Opgave 4.1 – Illustration af forbrugertillid ####
 #for at lave illustrationen henter vi DST's forbrugertillidsindikator fra FORV1
